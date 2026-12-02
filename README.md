@@ -25,6 +25,10 @@ A secure Batch script wrapper designed to launch MikroTik Winbox directly from *
 1. **Clone or Download the Repository:**
    Place the project files in a persistent directory on your local machine (e.g., `C:\dude-winbox-launcher`).
 
+   ```cmd
+   git clone https://github.com/santiag0z/The-Dude-Winbox-Launcher.git
+   ```
+
 2. **Create the Environment File:**
    Copy `.env.example` to create a new file named `.env`:
 
@@ -37,11 +41,11 @@ A secure Batch script wrapper designed to launch MikroTik Winbox directly from *
 
    ```env
    # Path to Winbox executable
-   WINBOX_PATH=C:\Mikrotik\winbox.exe
+   WINBOX_PATH=C:\WinBox_Windows\winbox.exe
 
    # Default fallback credentials (optional)
    WINBOX_LOGIN=admin
-   WINBOX_PASSWORD=your_password_here
+   WINBOX_PASSWORD=admin
    ```
 
 > **Security Warning:** Never commit your `.env` file to a public repository. Ensure `.env` is listed in your `.gitignore`.
@@ -60,10 +64,10 @@ Follow these steps to integrate the launcher into **The Dude Client**:
    - **Name:** Enter `Winbox Launcher` _(or your preferred tool name)_
    - **Command:** Enter the path to your `.bat` script followed by the target device address variable:
      ```cmd
-     "C:\dude-winbox-launcher\launcher.bat" "[Device.FirstAddress]"
+     "C:\The-Dude-Winbox-Launcher\launcher.bat" "[Device.FirstAddress]"
      ```
-     _(Adjust `C:\dude-winbox-launcher\launcher.bat` to match the exact location of the script on your machine)_.
-   - **Device:** Select `all`
+     _(Adjust `C:\The-Dude-Winbox-Launcher\launcher.bat` to match the exact location of the script on your machine)_.
+   - **Device:** Select `MikroTik` or `all`
 5. Click **Apply** and then **OK** to save.
 
 ---
