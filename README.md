@@ -1,4 +1,4 @@
-# Dude Winbox Launcher
+# The Dude Winbox Launcher
 
 A secure Batch script wrapper designed to launch MikroTik Winbox directly from **The Dude Client**, isolating local environment paths and default user credentials via a `.env` file.
 
